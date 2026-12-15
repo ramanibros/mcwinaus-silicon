@@ -1,4 +1,27 @@
-[
+[{
+    "id": 51,
+    "category": "Blog",
+    "date": "December 15, 2026",
+    "title": "Why Your Perth Business Website Is Slow (And How Much It's Costing You) | McWIN iTECH",
+    "link": "/blog/why-perth-business-website-slow-how-much-costing-you",
+    "description": "Slow website costing you customers? Learn why Perth business websites are slow and how much revenue you are losing. Fix speed with our proven checklist.",
+    "image": "/images/blog/blog_05.webp",
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+},
+    {
+    "id": 50,
+    "category": "Blog",
+    "date": "December 12, 2026",
+    "title": "Google Business Profile vs Website: Where Should Perth Businesses Focus? | McWIN iTECH",
+    "link": "/blog/google-business-profile-vs-website-perth-businesses-focus",
+    "description": "Google Business Profile or website for Perth businesses? Learn the difference, what each does best, and why you need both for local search success.",
+    "image": "/images/blog/blog_04.webp",
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+},
 {
     "id": 49,
     "category": "Blog",
